@@ -57,7 +57,24 @@ The UI is built with **Tailwind CSS** and enhanced with **shadcn/ui** components
 
 ## 📁 Project Structure
 
-### job-portal/ ├── client/ # React + Tailwind frontend │ ├── components/ │ ├── pages/ │ └── ... ├── server/ # Express backend API │ ├── routes/ │ ├── controllers/ │ └── models/ └── README.md
+```
+job-portal/
+├── Client/                 # React + Tailwind frontend
+│   ├── src/
+│   │   ├── components/     # UI components (shared, admin, auth)
+│   │   ├── hooks/          # Custom React hooks
+│   │   ├── redux/          # Redux store and slices
+│   │   └── utils/          # Constants and helpers
+│   ├── public/
+│   └── index.html
+├── Server/                 # Express backend API
+│   ├── controllers/        # Route handler logic
+│   ├── models/             # Mongoose schemas
+│   ├── routes/             # API route definitions
+│   ├── middlewares/        # Auth and file upload middleware
+│   └── utils/              # DB, Cloudinary, datauri helpers
+└── README.md
+```
 
 ---
 
